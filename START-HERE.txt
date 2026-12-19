@@ -1,0 +1,24 @@
+REHMAT POULTRY FARM | BROWSER INSTALLER SOURCE
+Domain: https://rehmatpoultryfarm.pro
+
+1. Enable HTTPS and create a NEW EMPTY MySQL database and user on the host.
+   Requires Apache rewrite/AllowOverride, PHP 8.2+, PDO MySQL, GD with PNG/JPEG/
+   WebP, sessions, mbstring and fileinfo, and MySQL 8 or MariaDB 10.11.
+2. Place these source files inside this domain's EMPTY public_html folder.
+   Keep hidden .htaccess files and do not leave archives in the document root.
+3. This Git copy has no setup key. From a local or hosting PHP terminal run:
+       php ops/issue-web-setup-key.php
+   The command prints a private key and creates private/.web-setup-key.json
+   with only a verifier and expiry. If generated locally, also upload the
+   generated file to the hosting private/ folder. Do not commit it or share
+   the printed key. A new key expires in seven days; --rotate invalidates
+   the previous key and any earlier unlocked setup session.
+4. Open https://rehmatpoultryfarm.pro/install.php and enter your setup key.
+   Supply the new DB credentials and choose your admin username and password.
+   Installer imports the schema and refuses already configured or nonempty DBs.
+5. Sign in at /admin. Setup locks automatically; delete install.php from the
+   live file manager. Verify /private/, /lib/ and /ops/ are blocked publicly.
+   Farm and manual payment operations stay off until separately configured.
+
+This is reusable source, not the already-keyed private hosting ZIP. It
+contains no live credentials, existing admin accounts or customer records.
