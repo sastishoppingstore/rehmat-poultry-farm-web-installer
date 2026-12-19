@@ -1,0 +1,9 @@
+/private/config.php
+/private/.installed
+/private/.setup-lock
+/private/.web-setup-key.json
+/private/.key-temp-*
+/private/.rehmat-conf-*
+*.zip
+*.log
+.env*

@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+# Route even existing files via the PHP gate so private preview protects assets consistently.
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^ index.php [L,QSA]
